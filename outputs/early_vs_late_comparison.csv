@@ -1,0 +1,4 @@
+Stage,Num_Features,Available_Features,MAE,RMSE,R2,Intervention_Utility
+Week 2 (Early-Term),3,"attendance_w2, quiz_attempts_w2, study_hours_w2",8.746,10.731,0.3827,High (8 weeks remaining) - lower reliability
+Week 6 (Mid-Term),4,"attendance_w6, assignment_marks_w6, quiz_attempts_w6, study_hours_w6",7.385,9.546,0.5115,Balanced (4 weeks remaining) - actionable & reliable
+Week 10 (Late-Term),4,"attendance_pct, assignment_marks, quiz_attempts, study_hours",6.386,8.144,0.6445,"Low (pre-exam) - highest accuracy, little time left"

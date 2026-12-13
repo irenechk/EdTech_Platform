@@ -1,0 +1,4 @@
+Algorithm,MAE,RMSE,R2,Interpretability,Suitability_for_Mentoring
+Linear Regression,6.386,8.144,0.6445,High (explicit equation & coefficients),Highest - transparent and easy to explain
+Decision Tree Regressor,6.831,8.507,0.6121,"Moderate-High (rule-based splits, depth=4)",Moderate - step-like thresholds can feel rigid
+Random Forest Regressor,6.302,8.147,0.6442,Low (ensemble of 100 trees),Lower - harder to explain individual predictions
