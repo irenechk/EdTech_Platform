@@ -53,6 +53,7 @@ Three regression algorithms are trained and compared.
 ```text
 Majorp/
 │
+├── app.py
 ├── ml cs.pdf
 ├── README.md
 ├── requirements.txt
@@ -96,6 +97,7 @@ Majorp/
 ## 6. Technologies Used
 
 - Python
+- Streamlit
 - Pandas
 - NumPy
 - Scikit-learn
@@ -179,6 +181,19 @@ python src/generate_report.py
 ```bash
 python src/generate_presentation.py
 ```
+
+### Run the Interactive Streamlit Web Application
+
+Launch the interactive dashboard after installing dependencies (`pip install -r requirements.txt`) and ensuring `models/trained_model.pkl` exists:
+
+```bash
+streamlit run app.py
+```
+
+**Using the Dashboard:**
+1. Review the overview KPI cards (Selected Model: Linear Regression, Test MAE: `6.386`, RMSE: `8.144`, R²: `0.6445` on simulated data).
+2. Enter a student's **Attendance (%)**, **Assignment Marks (/100)**, **Quiz Attempts**, and **Daily Study Hours**, or click **Load Example Student Profile** (`65%`, `58`, `6`, `1.5 hrs/day`).
+3. Click **Predict Performance** to compute the score using the saved model (`models/trained_model.pkl`), view linear feature contributions, and inspect supportive mentoring recommendations (using the illustrative `60/100` threshold).
 
 ### Run the Jupyter Notebook (Optional)
 
